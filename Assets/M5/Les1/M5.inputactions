@@ -1,0 +1,57 @@
+{
+    "version": 1,
+    "name": "M5",
+    "maps": [
+        {
+            "name": "M5Actions",
+            "id": "7b1e1a17-cb76-489f-816b-648d972f5392",
+            "actions": [
+                {
+                    "name": "Point",
+                    "type": "Value",
+                    "id": "d1bc47aa-8ebc-417f-8ee7-70062e86d030",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "Press",
+                    "type": "Button",
+                    "id": "083fc223-33b3-49ca-aa12-ddcb43addf20",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "c94d9760-4481-4b43-836e-755d4795406f",
+                    "path": "<Pointer>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Point",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3a0ae1af-6a76-4deb-8121-89c0f19b98a1",
+                    "path": "<Pointer>/press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Press",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
